@@ -2,8 +2,6 @@
 
 > Full-stack web dev, AI enthusiast, bedroom producer 🚀
 
----
-
 ### 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -15,13 +13,10 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
----
-
 ### 📫 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-%2312100E?style=flat&logo=github&logoColor=white)](https://github.com/samCrock)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2?style=flat&logo=twitter&logoColor=white)](https://twitter.com/samCrock)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:samlombardi86@gmail.com)
 
 ---
-
 ⭐️ From [samCrock](https://github.com/samCrock)
