@@ -16,6 +16,7 @@
 ### 📫 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-%2312100E?style=flat&logo=github&logoColor=white)](https://github.com/samCrock)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:samlombardi86@gmail.com)
 
 ---
 ⭐️ From [samCrock](https://github.com/samCrock)
